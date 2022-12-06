@@ -1,5 +1,3 @@
-# Installing Ampletracks
-
 ## Linux
 
 ### OS Version
